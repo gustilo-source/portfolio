@@ -1,0 +1,106 @@
+:root {
+    --bg-dark: #3a2a22;
+    --accent-orange: #c78c5d;
+    --nav-dark: #1e130c;
+    --input-bg: #61554d;
+    --active-text: #e6b17a;
+}
+
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-dark);
+    overflow-x: hidden;
+}
+
+.main-container {
+    min-height: 100vh;
+    position: relative;
+    padding: 20px;
+}
+
+/* The curved background shape on the left */
+.bg-shape {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 60%;
+    height: 100%;
+    background-color: var(--accent-orange);
+    border-bottom-right-radius: 50% 100%;
+    z-index: 0;
+}
+
+.content-wrapper {
+    z-index: 1;
+}
+
+/* Navbar pill design */
+.custom-nav {
+    background-color: var(--nav-dark);
+    border-radius: 50px;
+    padding: 10px 40px;
+    max-width: 900px;
+}
+
+.nav-link {
+    color: white !important;
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+.nav-link.active {
+    color: var(--active-text) !important;
+}
+
+/* Text styles */
+.italic-style {
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.social-links a {
+    color: #1e130c;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Form Card */
+.form-card {
+    background-color: rgba(30, 19, 12, 0.85); /* Dark semi-transparent */
+    border-radius: 40px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+.custom-input {
+    background-color: var(--input-bg);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    padding: 12px 15px;
+}
+
+.custom-input::placeholder {
+    color: #aaa;
+}
+
+.custom-input:focus {
+    background-color: #72665d;
+    box-shadow: none;
+    color: white;
+}
+
+.btn-submit {
+    background-color: #72665d;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: var(--accent-orange);
+    color: white;
+}
